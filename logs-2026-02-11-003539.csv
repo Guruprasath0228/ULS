@@ -1,0 +1,10 @@
+Timestamp,Level,Source,Message,Metadata
+2026-02-10T15:53:41.268578+00:00,FATAL,Database,"Demo log generated at 21:23:39","{""demo"":true,""random"":0.3110216299884825}"
+2026-02-10T15:21:37.381481+00:00,INFO,Database,"Demo log generated at 20:51:36","{""demo"":true,""random"":0.12560839680978175}"
+2026-02-10T14:28:41.142093+00:00,WARN,Server,"Memory usage high: 85%","{""usage"":0.85}"
+2026-02-10T14:28:41.142093+00:00,ERROR,Database,"Connection timeout on query","{""query_id"":""9823""}"
+2026-02-10T14:28:41.142093+00:00,INFO,App,"Application started successfully","{""version"":""1.0.0""}"
+2026-02-10T14:28:41.142093+00:00,INFO,API,"User login successful","{""user_id"":""test-user""}"
+2026-02-10T14:28:41.142093+00:00,ERROR,App,"Unexpected token in JSON at position 0","{""file"":""config.json""}"
+2026-02-10T14:28:41.142093+00:00,FATAL,Server,"Kernel panic - system halting","{""error_code"":500}"
+2026-02-10T14:28:41.142093+00:00,DEBUG,API,"Incoming request to /api/v1/health","{""method"":""GET""}"
